@@ -2,14 +2,59 @@
   "candidateName": "Candidato(a)",
   "partyPrimaryColor": "#0b3d91",
   "partyAccentColor": "#f2a900",
-  "serverUrl": "https://ricky-platinum-deposits-hydrocodone.trycloudflare.com",
+  "serverUrl": "https://easily-motivated-approach-watch.trycloudflare.com",
   "mapWidth": 1000,
   "mapHeight": 700,
   "rooms": [
-    { "id": "recepcao",      "name": "Recepção",                  "x": 0,   "y": 0,   "w": 260, "h": 700, "color": "#16223d", "icon": "🚪" },
-    { "id": "auditorio",     "name": "Auditório Virtual",          "x": 260, "y": 0,   "w": 430, "h": 400, "color": "#1c2f57", "icon": "🎙️" },
-    { "id": "atendimento",   "name": "Atendimento ao Eleitor",     "x": 690, "y": 0,   "w": 310, "h": 400, "color": "#22376a", "icon": "📋" },
-    { "id": "imprensa",      "name": "Sala de Imprensa",           "x": 260, "y": 400, "w": 430, "h": 300, "color": "#1a2c50", "icon": "📰" },
-    { "id": "gabinete",      "name": "Gabinete do Candidato",      "x": 690, "y": 400, "w": 310, "h": 300, "color": "#1f335c", "icon": "🏛️" }
+    {
+      "id": "recepcao",
+      "name": "Recepção",
+      "x": 0,
+      "y": 0,
+      "w": 260,
+      "h": 700,
+      "color": "#16223d",
+      "icon": "🚪"
+    },
+    {
+      "id": "auditorio",
+      "name": "Auditório Virtual",
+      "x": 260,
+      "y": 0,
+      "w": 430,
+      "h": 400,
+      "color": "#1c2f57",
+      "icon": "🎙️"
+    },
+    {
+      "id": "atendimento",
+      "name": "Atendimento ao Eleitor",
+      "x": 690,
+      "y": 0,
+      "w": 310,
+      "h": 400,
+      "color": "#22376a",
+      "icon": "📋"
+    },
+    {
+      "id": "imprensa",
+      "name": "Sala de Imprensa",
+      "x": 260,
+      "y": 400,
+      "w": 430,
+      "h": 300,
+      "color": "#1a2c50",
+      "icon": "📰"
+    },
+    {
+      "id": "gabinete",
+      "name": "Gabinete do Candidato",
+      "x": 690,
+      "y": 400,
+      "w": 310,
+      "h": 300,
+      "color": "#1f335c",
+      "icon": "🏛️"
+    }
   ]
 }
