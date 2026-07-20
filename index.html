@@ -347,8 +347,8 @@
   }
 
   // ---------- Movimento ----------
-  window.addEventListener('keydown', (e) => { keys[e.key.toLowerCase()] = true; markActive(); });
-  window.addEventListener('keyup', (e) => { keys[e.key.toLowerCase()] = false; });
+  window.addEventListener('keydown', (e) => { if (e.key) keys[e.key.toLowerCase()] = true; markActive(); });
+  window.addEventListener('keyup', (e) => { if (e.key) keys[e.key.toLowerCase()] = false; });
   window.addEventListener('mousemove', markActive);
   window.addEventListener('touchstart', markActive);
 
